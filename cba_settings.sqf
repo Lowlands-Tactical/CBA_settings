@@ -733,18 +733,18 @@ cba_ui_notifyLifetime = 4;
 cba_ui_StorePasswords = 1;
 
 // cTab
-ctab_compass_enable = true;
-ctab_core_bft_mode = 1;
-ctab_core_defMapStyle = "SAT";
-ctab_core_drawMainMap = false;
-ctab_core_gridPrecision = 0;
-ctab_core_helmetcam_mode = 1;
-ctab_core_microDagrGroupBFT = true;
-force ctab_core_sync_time = 30;
-ctab_core_uav_mode = 1;
-ctab_core_useAceMicroDagr = true;
-ctab_core_useArmaMarker = false;
-ctab_core_useMils = false;
+force force ctab_compass_enable = false;
+force force ctab_core_bft_mode = 1;
+force force ctab_core_defMapStyle = "SAT";
+force force ctab_core_drawMainMap = false;
+force force ctab_core_gridPrecision = 0;
+force force ctab_core_helmetcam_mode = 1;
+force force ctab_core_microDagrGroupBFT = true;
+force force ctab_core_sync_time = 15;
+force force ctab_core_uav_mode = 1;
+force force ctab_core_useAceMicroDagr = true;
+force force ctab_core_useArmaMarker = true;
+force force ctab_core_useMils = true;
 
 // Death and Hit Reactions
 force force WBK_DeathAnimMod_Death_Chance = 69;
